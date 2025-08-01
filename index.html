@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Girlfriend Day 💖</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Arial', sans-serif;
+      overflow: hidden;
+      background: url('background.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .game-screen {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: rgba(255,255,255,0.2);
+      backdrop-filter: blur(5px);
+    }
+
+    .heart-button {
+      font-size: 4rem;
+      cursor: pointer;
+      border: none;
+      background: none;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    .content {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      height: 100vh;
+      overflow-y: auto;
+      background-color: rgba(255,255,255,0.8);
+    }
+
+    .message {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    img {
+      max-width: 80%;
+      border-radius: 15px;
+      margin-bottom: 1rem;
+    }
+
+    video {
+      max-width: 90%;
+      border-radius: 15px;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <audio id="bgMusic" autoplay loop>
+    <source src="song.m4a" type="audio/mp4" />
+    Your browser does not support the audio tag.
+  </audio>
+
+  <div class="game-screen" id="gameScreen">
+    <h2>Hi sayang! 💕</h2>
+    <p>Tap the heart to unlock a surprise just for you!</p>
+    <button class="heart-button" onclick="startExperience()">❤️</button>
+  </div>
+
+  <div class="content" id="content">
+    <div class="message">
+      <p>Hello sayangku Afrina, HAPPY NATIONAL GIRLFRIEND DAYY 💞💓💗💖!!</p>
+      <p>Thank you for being my girlfriend and allowing me to be by your side. I’m so lucky to have someone as gorgeous and thoughtful as you 😆</p>
+      <p>Every time we’re together, I feel recharged and blessed. I LOVE YOU SO MUCH SAYANGG!! 🥰😘</p>
+    </div>
+    <img src="couple.jpg" alt="Couple Photo" />
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <script>
+    function startExperience() {
+      document.getElementById('gameScreen').style.display = 'none';
+      document.getElementById('content').style.display = 'flex';
+      document.getElementById('bgMusic').play();
+    }
+  </script>
+</body>
+</html>
